@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Rules",
+    "description": "Create and manage rules in Markdown from Settings → Rules. Enabled rules are added to the assistant's instructions in every chat, so the assistant follows them while working. Rules are stored in the profile configuration and take effect immediately."
+  }
+}
