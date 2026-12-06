@@ -1,3 +1,5 @@
+English | [简体中文](README.zh.md)
+
 # Rules
 
 A DeepSeek Harness plugin that lets you create and manage rules in Markdown and have the assistant follow them in chat.
